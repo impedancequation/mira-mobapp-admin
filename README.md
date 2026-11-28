@@ -26,7 +26,7 @@ A backend API server for the admin panel of the Mira mobile application. This pr
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/mitcheltastic/mira-mobapp-admin.git
+   git clone https://github.com/impedancequation/mira-mobapp-admin.git
    cd mira-mobapp-admin
    ```
 
@@ -138,4 +138,4 @@ This project is licensed under the ISC License.
 
 ## Repository
 
-[GitHub Repository](https://github.com/mitcheltastic/mira-mobapp-admin)
+[GitHub Repository](https://github.com/impedancequation/mira-mobapp-admin)

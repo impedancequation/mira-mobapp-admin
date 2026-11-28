@@ -10,16 +10,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mitcheltastic/mira-mobapp-admin.git"
+    "url": "git+https://github.com/impedancequation/mira-mobapp-admin.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/mitcheltastic/mira-mobapp-admin/issues"
+    "url": "https://github.com/impedancequation/mira-mobapp-admin/issues"
   },
-  "homepage": "https://github.com/mitcheltastic/mira-mobapp-admin#readme",
+  "homepage": "https://github.com/impedancequation/mira-mobapp-admin#readme",
   "dependencies": {
     "@supabase/supabase-js": "^2.89.0",
     "bcryptjs": "^3.0.3",
